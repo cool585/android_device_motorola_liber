@@ -23,6 +23,10 @@ $(call inherit-product, device/motorola/sm6150-common/common.mk)
 # Get non-open-source specific aspects
 $(call inherit-product, vendor/motorola/liber/liber-vendor.mk)
 
+# Moto Camera 4
+TARGET_MOTCAMERA4 := liber
+$(call inherit-product-if-exists, vendor/motorola/MotCamera4-sm7150/motcamera4.mk)
+
 # Dolby
 # The vendored runtime provides both the DAP effects and the Codec2 store.
 # It also builds LunarisDolby, so it must not be added here as well.
