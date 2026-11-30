@@ -22,6 +22,16 @@ prebuilt_etc {
     vendor: true,
 }
 
+// Delayed-start override for the Dolby Codec2 HAL (avoids a boot race with the
+// Dolby DMS HAL that makes the c2 service SIGSEGV in main before restarting).
+// Named "zz-" so it is parsed after the original vendor.dolby.media.c2@1.0-service.rc.
+prebuilt_etc {
+    name: "zz-dolby-media-c2-delay.rc",
+    src: "zz-dolby-media-c2-delay.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
 // Init executables
 sh_binary {
     name: "init.oem.fingerprint.sh",
