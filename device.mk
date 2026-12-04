@@ -84,6 +84,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libbase_shim
 
+# Rhythm Music Player
+$(call inherit-product-if-exists, packages/apps/Rhythm/rhythm.mk)
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
