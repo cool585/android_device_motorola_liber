@@ -15,11 +15,14 @@
       "Path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq",
       "Values": [
         "9999999",
+        "1324800",
         "1248000",
+        "1017600",
         "576000",
         "0"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 5
     },
     {
       "Name": "CPUBigClusterMaxFreq",
@@ -44,7 +47,8 @@
         "652800",
         "0"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 6
     },
     {
       "Name": "GPUMaxFreq",
@@ -63,9 +67,11 @@
         "0",
         "3",
         "4",
+        "5",
         "7"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 4
     },
     {
       "Name": "GPUBusMinFreq",
@@ -76,25 +82,8 @@
         "3879",
         "0"
       ],
-      "ResetOnInit": true
-    },
-    {
-      "Name": "GPUForceRailOn",
-      "Path": "/sys/class/kgsl/kgsl-3d0/force_rail_on",
-      "Values": [
-        "1",
-        "0"
-      ],
-      "ResetOnInit": true
-    },
-    {
-      "Name": "GPUForceClkOn",
-      "Path": "/sys/class/kgsl/kgsl-3d0/force_clk_on",
-      "Values": [
-        "1",
-        "0"
-      ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 3
     },
     {
       "Name": "GPUIdleTimer",
@@ -103,7 +92,8 @@
         "10000",
         "80"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "TASchedtuneBoost",
@@ -114,7 +104,8 @@
         "15",
         "10"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 3
     },
     {
       "Name": "TASchedtuneHighCap",
@@ -123,7 +114,8 @@
         "1",
         "0"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CDSchedtuneBoost",
@@ -132,7 +124,8 @@
         "1",
         "0"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CDSchedtuneHighCap",
@@ -141,7 +134,8 @@
         "1",
         "0"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CPUBWHystTriggerCount",
@@ -150,7 +144,8 @@
         "0",
         "3"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CPUBWHistMemory",
@@ -159,7 +154,8 @@
         "0",
         "20"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CPUBWHystLength",
@@ -168,7 +164,8 @@
         "0",
         "10"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CPUBWSampleMs",
@@ -177,7 +174,8 @@
         "10",
         "4"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CPUBWIOPercent",
@@ -186,7 +184,8 @@
         "80",
         "34"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "CPUBWMinFreq",
@@ -197,7 +196,8 @@
         "7110",
         "4577"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 3
     },
     {
       "Name": "LLCCBWMinFreq",
@@ -207,7 +207,8 @@
         "2597",
         "762"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 2
     },
     {
       "Name": "LLCCBWSampleMs",
@@ -216,7 +217,8 @@
         "10",
         "4"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "LLCCBWHistMemory",
@@ -225,7 +227,8 @@
         "0",
         "20"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "LLCCBWHystLength",
@@ -234,7 +237,8 @@
         "0",
         "10"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "L3LittleClusterMinFreq",
@@ -243,7 +247,8 @@
         "1459200000",
         "300000000"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "LLCCBWHystTriggerCount",
@@ -252,7 +257,8 @@
         "0",
         "3"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "L3BigClusterMinFreq",
@@ -261,7 +267,8 @@
         "1459200000",
         "300000000"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "PMQoSCpuDmaLatency",
@@ -270,7 +277,8 @@
         "44",
         "100"
       ],
-      "HoldFd": true
+      "HoldFd": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "EnergyAware",
@@ -279,7 +287,8 @@
         "0",
         "1"
       ],
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "DefaultIndex": 1
     },
     {
       "Name": "PowerHALMainState",
@@ -288,7 +297,8 @@
         "SUSTAINED_PERFORMANCE",
         ""
       ],
-      "Type": "Property"
+      "Type": "Property",
+      "DefaultIndex": 1
     },
     {
       "Name": "PowerHALAudioState",
@@ -297,7 +307,8 @@
         "AUDIO_STREAMING_LOW_LATENCY",
         ""
       ],
-      "Type": "Property"
+      "Type": "Property",
+      "DefaultIndex": 1
     },
     {
       "Name": "PowerHALRenderingState",
@@ -306,7 +317,8 @@
         "EXPENSIVE_RENDERING",
         ""
       ],
-      "Type": "Property"
+      "Type": "Property",
+      "DefaultIndex": 1
     },
     {
       "Name": "DoubleTapToWakeEnable",
@@ -382,6 +394,12 @@
     },
     {
       "PowerHint": "INTERACTION",
+      "Node": "PMQoSCpuDmaLatency",
+      "Duration": 0,
+      "Value": "44"
+    },
+    {
+      "PowerHint": "INTERACTION",
       "Node": "CPUBWHystTriggerCount",
       "Duration": 0,
       "Value": "0"
@@ -414,7 +432,7 @@
       "PowerHint": "LAUNCH",
       "Node": "EnergyAware",
       "Duration": 800,
-      "Value": "0"
+      "Value": "1"
     },
     {
       "PowerHint": "LAUNCH",
@@ -432,7 +450,7 @@
       "PowerHint": "LAUNCH",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 800,
-      "Value": "9999999"
+      "Value": "1324800"
     },
     {
       "PowerHint": "LAUNCH",
@@ -463,18 +481,6 @@
       "Node": "CPUBWMinFreq",
       "Duration": 800,
       "Value": "14236"
-    },
-    {
-      "PowerHint": "LAUNCH",
-      "Node": "GPUForceClkOn",
-      "Duration": 800,
-      "Value": "1"
-    },
-    {
-      "PowerHint": "LAUNCH",
-      "Node": "GPUForceRailOn",
-      "Duration": 800,
-      "Value": "1"
     },
     {
       "PowerHint": "LAUNCH",
@@ -811,6 +817,30 @@
       "Node": "GPUMinFreq",
       "Duration": 800,
       "Value": "3"
+    }
+  ],
+  "AdpfConfig": [
+    {
+      "Name": "REFRESH_60FPS",
+      "PID_On": true,
+      "PID_Po": 5.0,
+      "PID_Pu": 3.0,
+      "PID_I": 0.001,
+      "PID_I_Init": 200,
+      "PID_I_High": 512,
+      "PID_I_Low": -120,
+      "PID_Do": 500.0,
+      "PID_Du": 0.0,
+      "UclampMin_On": true,
+      "UclampMin_Init": 100,
+      "UclampMin_High": 512,
+      "UclampMin_Low": 0,
+      "SamplingWindow_P": 1,
+      "SamplingWindow_I": 0,
+      "SamplingWindow_D": 1,
+      "ReportingRateLimitNs": 16666666,
+      "TargetTimeFactor": 1.0,
+      "StaleTimeFactor": 10.0
     }
   ]
 }
