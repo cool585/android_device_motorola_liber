@@ -49,6 +49,12 @@ TARGET_MODULE_ALIASES += \
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
+# MotCamera-common ships its own vendor/build.prop which also defines
+# vendor.camera.aux.packagelist. The merged list (Aperture + Moto Camera)
+# lives in vendor.prop above, so drop that duplicate source to keep a single
+# assignment and avoid post_process_props failing on duplicate sysprops.
+TARGET_VENDOR_PROP := $(filter-out vendor/motorola/MotCamera-common/proprietary/vendor/build.prop,$(TARGET_VENDOR_PROP))
+
 # SELinux
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor

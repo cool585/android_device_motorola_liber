@@ -4,4 +4,7 @@ bluetooth.device.default_name=Motorola One Fusion+
 # Camera
 persist.vendor.camera.expose.aux=1
 persist.vendor.camera.privapp.list=org.lineageos.aperture,com.motorola.camera3
-vendor.camera.aux.packagelist=org.lineageos.aperture,com.motorola.camera3
+# Merged with the values MotCamera-common used to append through its own
+# vendor/build.prop (that file is filtered out in BoardConfig.mk).
+vendor.camera.aux.packagelist=org.lineageos.aperture,com.motorola.camera2,com.motorola.camera3,com.motorola.camera5
+vendor.camera.aux.packagelist2=com.motorola.ccc,com.android.settings,com.motorola.motocit
