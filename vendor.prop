@@ -4,4 +4,8 @@ bluetooth.device.default_name=Motorola One Fusion+
 # Camera
 persist.vendor.camera.expose.aux=1
 persist.vendor.camera.privapp.list=org.lineageos.aperture
-vendor.camera.aux.packagelist=org.lineageos.aperture
+vendor.camera.aux.packagelist=org.lineageos.aperture,com.motorola.camera5
+
+# Disable Vidhance EIS
+vendor.vidhance.enabled=0
+vendor.vidhance.video.enabled=0
