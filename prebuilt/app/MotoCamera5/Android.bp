@@ -15,7 +15,6 @@ android_app_import {
     apk: ":MotoCamera5_apk",
     presigned: true,
     preprocessed: true,
-    skip_preprocessed_apk_checks: true,
     privileged: true,
     product_specific: true,
     dex_preopt: {
