@@ -93,4 +93,5 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 # Moto Camera 4
+TARGET_MOTCAMERA4 := liber
 $(call inherit-product-if-exists, vendor/motorola/MotCamera4-sm7150/motcamera4.mk)
