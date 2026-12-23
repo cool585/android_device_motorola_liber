@@ -56,6 +56,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/power/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
+# SurfaceFlinger
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,60)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
+
 # Init
 PRODUCT_PACKAGES += \
     init.mmi.overlay.rc \

@@ -31,3 +31,7 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.sensors.mot_ltv=true \
     persist.vendor.sensors.hal_trigger_ssr=true \
     persist.vendor.sensors.odl.adsp=true
+
+# Maintainer
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.lunaris.maintainer=DhineshCool

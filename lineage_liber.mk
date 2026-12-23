@@ -43,6 +43,10 @@ TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
 
+# Lunaris
+TARGET_OPTIMIZED_DEXOPT := true
+USE_REALITY_ENGINE := true
+
 #crdroid
 #$(call inherit-product, vendor/gms/gms_mini.mk)
 #WITH_GMS := true
