@@ -18,6 +18,9 @@
 # core_64_bit.mk/full_base_telephony.mk, as base_vendor.mk reads it.
 TARGET_SUPPORTS_OMX_SERVICE := false
 
+# Enable ADB by default and disable ADB authentication
+WITH_ADB_INSECURE := true
+
 # Inherit from those products. Most specific first.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
