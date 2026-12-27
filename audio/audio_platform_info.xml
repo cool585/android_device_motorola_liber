@@ -54,13 +54,13 @@
 
 <pcm_ids>
 	<usecase name="USECASE_AUDIO_SPKR_CALIB_TX" type="in" id="39" />
-	<usecase name="USECASE_AUDIO_PLAYBACK_LOW_LATENCY" type="out" id="13" />
-	<usecase name="USECASE_AUDIO_RECORD_LOW_LATENCY" type="in" id="13" />
+	<usecase name="USECASE_AUDIO_PLAYBACK_LOW_LATENCY" type="out" id="4" />
+	<usecase name="USECASE_AUDIO_RECORD_LOW_LATENCY" type="in" id="4" />
 	<usecase name="USECASE_VOICEMMODE1_CALL" type="in" id="2" />
 	<usecase name="USECASE_VOICEMMODE1_CALL" type="out" id="2" />
 	<usecase name="USECASE_VOICEMMODE2_CALL" type="in" id="19" />
 	<usecase name="USECASE_VOICEMMODE2_CALL" type="out" id="19" />
-	<usecase name="USECASE_AUDIO_PLAYBACK_OFFLOAD" type="out" id="8" />
+	<usecase name="USECASE_AUDIO_PLAYBACK_OFFLOAD" type="out" id="7" />
 	<usecase name="USECASE_AUDIO_PLAYBACK_AFE_PROXY" type="out" id="6" />
 	<usecase name="USECASE_AUDIO_RECORD_AFE_PROXY" type="in" id="7" />
 	<usecase name="USECASE_AUDIO_PLAYBACK_VOIP" type="out" id="16" />
